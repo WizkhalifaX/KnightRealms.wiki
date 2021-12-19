@@ -1,5 +1,15 @@
 # Book News Server Information
-**SERVER NEWS IN-GAME** `(TIP: You can click the text so you can be directed to the new tab link to read more information)`
+**SERVER NEWS IN-GAME** `(TIP: You can click the highlight text and by doing so, you will be directed to the new tab site to read more information about the highlighted word)`
+* [**Battlepass**](https://t.ly/j79y), plugin has been added.
+* [**Dungeons**](https://t.ly/j79y), plugin was also added.
+* [**Music**](https://t.ly/j79y), custom music was been added on the server.
+* [**Anti SpeedRunners Revamp**](https://t.ly/j79y).
+* **All New Custom Models Mobs Texture, has been fixed.**
+* **Removed Woodcutting on '_Resource World_'**.
+* **Changed Dungeon Spiders, Location**.
+* [**Added New Town**](https://t.ly/j79y), at Spawn.
+
+## LAST 24 DAY/s UPDATES
 * [Added New Custom Mobs/Models](https://www.toptal.com/developers/hastebin/helogijafe.kotlin)
 * [Added New Dungeons](https://www.toptal.com/developers/hastebin/vepawixogu.kotlin)
 * [New Server Storie/s](https://www.toptal.com/developers/hastebin/aqarizidih.php)
