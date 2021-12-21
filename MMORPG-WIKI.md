@@ -103,11 +103,18 @@ These are the following Commands that you can use in MMORPG;
 • /dailyWIZ
 > This command allows you to get a daily PPV link to get rewards.
 
+• /wild | /rtp
+> Teleport to random location.
+>> Available only when finish **THE LAST FREEDOM** quest.
+
 • /Lands help [page]
 > Display command usages of Lands.
 
-• /Lands claim
-> Claim chunks.
+• /Lands create
+> Create a land.
+
+• /Lands wild [world]
+> Teleport to random location.
 
 • [item]
 > This chat code allows you to show off your item in the chat.
@@ -115,7 +122,7 @@ These are the following Commands that you can use in MMORPG;
 • [inventory]
 > This chat code allows you to show off your inventory in the chat.
 ```
-[More Commands Here](https://test)
+[More Commands Here](https://github.com/WizkhalifaX/KnightRealms/wiki/More-Commands)
 
 ### ENDING 
 *MMORPG-Survival based on high fantasy, and it is, of course, set in a large open world. It will have a strong focus on group-oriented content and social interaction. It’ll take place in Knight Realms, a world populated by deities and heroes. The player takes on the role of a Mortal hero, and you’re tasked with reclaiming lands of the Realm. The combat will focus on preparation and awareness, allowing players to be challenged through scenarios that require understanding and skill to rise above their opponents.*
